@@ -1,0 +1,410 @@
+Capital One|Finance|banking;cloud data tools
+OpenAI|AI|foundation models;ChatGPT;APIs
+IBM|Consulting|hybrid cloud;watsonx;consulting
+PwC|Consulting|professional services;cloud transformation
+Capgemini|Consulting|IT services;cloud migration
+Concierto by Trianz|Cloud ops|cloud management;migration
+Genpact|Consulting|business process services;data and AI
+SnapLogic|Data|integration platform;data pipelines
+Checkmarx|Security|application security;code scanning
+Checkly|Observability|synthetic monitoring;API checks
+Granica.ai|Data|data lake efficiency;AI data
+Freshworks Inc|Business apps|customer service;IT service management
+Industry Zone|AWS|AWS industry demos
+Loka|Consulting|AWS consulting;AI engineering
+Duckbill|Cloud cost|AWS bill analysis;cost consulting
+Belden|Networking|industrial networking;cabling
+SoftServe|Consulting|IT services;software engineering
+Cartesia|AI|voice AI;text to speech
+Monte Carlo AI|Data|data observability;data quality
+Traversal|Observability|AI site reliability;incident root cause
+Impetus Technologies Inc|Consulting|data engineering;cloud migration
+Octopus Deploy|DevTools|continuous delivery;release automation
+Vonage, Part of Ericsson|Business apps|communications APIs;contact center
+Exa|AI|search API for AI
+Bronto|Observability|log management
+Tech Mahindra|Consulting|IT services
+Kore.ai|AI|conversational AI;AI agents
+SailPoint|Identity|identity governance
+Zscaler|Security|zero trust;secure web access
+TwelveLabs|AI|video understanding models
+Intel Corporation|Hardware|processors;AI chips
+ServiceNow|Business apps|IT workflows;service management
+env zero|DevTools|infrastructure as code automation;Terraform
+Zafran|Security|exposure management;vulnerability prioritization
+Akuity|DevTools|Argo CD;GitOps
+AI/R Compass UOL|Consulting|IT services;AI engineering
+Splunk, by Cisco|Observability|log analytics;SIEM
+PagerDuty|Observability|incident response;on-call
+Rackspace Technology|Consulting|managed cloud services
+Netskope|Security|SASE;cloud access security
+Fivetran + dbt Labs|Data|data pipelines;data transformation
+Factory|AI|AI coding agents
+Infosys|Consulting|IT services
+FusionAuth|Identity|customer login;authentication
+LocalStack|DevTools|local AWS emulator;testing
+Sonrai Security|Security|cloud permissions;least privilege
+Grafana Labs|Observability|dashboards;metrics and logs;open source
+nOps|Cloud cost|AWS cost optimization
+PuppyGraph|Databases|graph query engine
+mirrord by MetalBear|DevTools|Kubernetes local development
+Perficient|Consulting|digital consulting
+Cyber Security Cloud|Security|managed WAF rules
+Tracebit|Security|cloud canaries;threat detection
+Brave|AI|search API;private browser
+Straive|Consulting|data and content services
+Lyzr|AI|AI agent platform
+eGain|Business apps|knowledge management;customer service
+Spectro Cloud|Cloud ops|Kubernetes management
+Redis|Databases|in-memory database;caching
+Wiz|Security|cloud security posture
+Workato|Data|integration;workflow automation
+Spacelift|DevTools|infrastructure as code orchestration
+Fireworks|AI|model inference;open models
+Pega|Business apps|workflow automation;low-code
+Pluralsight|Training|tech skills training
+Precisely|Data|data integrity;data quality
+Lightedge|Cloud ops|colocation;managed hosting
+Zapier|Business apps|no-code automation
+Builder Zone|AWS|hands-on builds;demos
+SUSE|Cloud ops|enterprise Linux;Rancher Kubernetes
+Firefly|Cloud ops|cloud asset management;infrastructure as code
+1Password|Identity|password manager;secrets
+Prowler|Security|open-source cloud security;compliance checks
+SAP|Business apps|ERP;business software
+Komodor|Cloud ops|Kubernetes troubleshooting
+Pulumi|DevTools|infrastructure as code
+ControlMonkey|DevTools|Terraform automation
+Cloud Storage Security|Security|S3 malware scanning;data protection
+Red Hat|Cloud ops|enterprise Linux;OpenShift
+AMD|Hardware|processors;GPUs
+Teleport|Identity|infrastructure access
+BeyondTrust|Identity|privileged access management
+Kong|Networking|API gateway;API management
+Percona|Databases|open-source database support
+WorkOS|Identity|enterprise login APIs;SSO
+AT&T Business|Networking|connectivity;business networks
+Fujitsu|Consulting|IT services
+PointFive|Cloud cost|cloud cost optimization
+StreamNative|Data|data streaming;Apache Pulsar
+Rootly AI|Observability|incident management
+Cockroach Labs|Databases|distributed SQL
+Datafy|Cloud cost|storage cost optimization
+Zabbix|Observability|open-source monitoring
+Miracle Software Systems, Inc.|Consulting|IT services
+ReadMe|DevTools|API documentation
+Elastio|Backup|ransomware recovery checks
+Tata Consultancy Services|Consulting|IT services
+LlamaIndex|AI|LLM data framework;document agents
+Equinix|Networking|data centers;interconnection
+Glean|AI|enterprise search;work assistant
+CitiusTech|Consulting|healthcare technology services
+Flexera|Cloud cost|FinOps;IT asset management
+ProsperOps|Cloud cost|automated AWS commitments
+Classmethod, inc.|Consulting|AWS consulting
+Vercel|DevTools|frontend hosting;Next.js
+TiDB powered by PingCAP|Databases|distributed SQL
+Cyera|Security|data security posture
+Bytebase|Databases|database change management
+Meticulous|DevTools|automated frontend testing
+Datadog|Observability|monitoring;logs;security
+Vantage|Cloud cost|cloud cost visibility
+LaunchDarkly|DevTools|feature flags
+Kehua Data Co., Ltd|Hardware|data center power;UPS
+Deepgram|AI|speech to text;voice AI
+Mission Cloud, a CDW Company|Consulting|AWS managed services
+Zesty|Cloud cost|automated cost optimization
+DoiT|Cloud cost|FinOps;cloud consulting
+Cognition|AI|AI software engineer;Devin
+Qodo|AI|AI code review;test generation
+Druva|Backup|SaaS backup;data protection
+GrowthBook|DevTools|feature flags;A/B testing
+Partner Advantage Zone|AWS|AWS partner programs
+Conga|Business apps|revenue management;contracts
+DeepL|AI|translation
+Elastic|Observability|search;logs;security analytics
+Tailscale|Networking|mesh VPN;secure access
+BMC Software|Cloud ops|IT operations;mainframe
+Automation Anywhere|Business apps|process automation
+Grepr.ai|Observability|log volume reduction
+StackGen|DevTools|infrastructure generation
+turbopuffer|Databases|vector search
+LangChain|AI|LLM app framework;agent tooling
+Baseten|AI|model inference
+ManageEngine|Cloud ops|IT management;monitoring
+pganalyze|Databases|Postgres performance monitoring
+Oligo Security|Security|runtime application security
+Coder|DevTools|cloud development environments
+Check Point Software|Security|firewalls;network security
+NeuBird|Observability|AI site reliability
+Onehouse|Data|data lakehouse;Apache Hudi
+Matterport|Business apps|3D digital twins
+Softchoice, a World Wide Technology co|Consulting|IT solutions
+NiCE|Business apps|contact center
+Stripe|Finance|payments
+Island|Security|enterprise browser
+Arctic Wolf|Security|managed detection and response
+Global Impact Zone|AWS|social impact;sustainability
+Aikido Security|Security|application security;code to cloud
+CloudBees|DevTools|CI/CD;Jenkins
+Cloudera|Data|data platform;hybrid data
+Trellix|Security|extended detection and response
+ThreatSTOP|Security|DNS and IP threat blocking
+Virtusa|Consulting|IT services
+Fairwinds|Cloud ops|managed Kubernetes
+Archera|Cloud cost|insured cloud commitments
+Qualcomm|Hardware|chips;edge AI
+Resolve AI|Observability|AI site reliability
+groundcover|Observability|eBPF observability
+Apono, now part of 1Password|Identity|just-in-time access
+Lucid Software|Business apps|diagramming;visual collaboration
+Browserbase|AI|browsers for AI agents
+CircleCI|DevTools|CI/CD
+AHEAD|Consulting|IT consulting
+Nutanix|Cloud ops|hybrid cloud infrastructure
+GFT Technologies|Consulting|financial services IT
+Honeycomb|Observability|tracing;debugging
+Cohesity|Backup|data protection;ransomware recovery
+TD SYNNEX|Consulting|IT distribution
+NeuraFlash, Part of Accenture|Consulting|Amazon Connect;Salesforce consulting
+Felt|Data|cloud mapping;GIS
+WorkSpan|Business apps|partner co-selling
+XBOW|Security|AI penetration testing
+Files.com|Data|managed file transfer
+Thoughtworks|Consulting|software consulting
+Commvault|Backup|data protection;cyber resilience
+Skyflow|Security|data privacy vault
+DataSunrise AI, Data and Database Security|Security|database security;data masking
+LogicMonitor|Observability|infrastructure monitoring
+Wipro|Consulting|IT services
+Illumio|Security|microsegmentation
+Twilio|Business apps|communications APIs
+Anaconda|Data|Python data science
+Oxylabs|Data|web data collection;proxies
+Cribl|Observability|telemetry pipelines
+PerfectScale by DoiT|Cloud cost|Kubernetes optimization
+Apica|Observability|synthetic monitoring;telemetry
+JIG-SAW Inc.|Cloud ops|managed operations;IoT
+GeekWire|Media|tech news
+Oracle|Databases|database;cloud applications
+ElevenLabs|AI|voice AI;text to speech
+SHI International Corp.|Consulting|IT solutions
+Openlayer|AI|AI evaluation;governance
+N2W|Backup|AWS backup;disaster recovery
+Port|DevTools|internal developer portal
+Coralogix|Observability|logs;monitoring
+Okta|Identity|single sign-on;workforce identity
+Descope|Identity|customer login;authentication
+Varonis|Security|data security
+RWX|DevTools|CI/CD
+Modal|AI|serverless GPU compute
+JetBrains|DevTools|IDEs
+SolarWinds|Observability|IT monitoring
+Senzing|Data|entity resolution
+Mezmo|Observability|telemetry pipelines
+Slalom|Consulting|business and tech consulting
+Booz Allen|Consulting|government consulting
+Atolio|AI|enterprise search
+Veeam Software|Backup|backup and recovery
+BrowserStack|DevTools|cross-browser testing
+PromptQL|AI|AI data access
+Zendesk|Business apps|customer service
+Docker|DevTools|containers
+Tackle|Business apps|cloud marketplace selling
+Apollo GraphQL|DevTools|GraphQL APIs
+OpenSearch|Databases|open-source search and analytics
+TEKsystems Global Services|Consulting|IT services
+Sentry|Observability|error tracking
+Siemens Digital Industries Software|Business apps|industrial software;product engineering
+Sysdig|Security|container and cloud security
+Redgate|Databases|database DevOps
+Retool|DevTools|internal tools builder
+NetApp|Data|cloud storage;data management
+Stacklet|Cloud ops|cloud governance;Cloud Custodian
+Saviynt|Identity|identity governance
+Materialize|Databases|streaming SQL
+GitProtect.io|Backup|DevOps data backup
+Xurrent|Business apps|IT service management
+Publicis Sapient|Consulting|digital transformation
+Tessell|Databases|managed database service
+Box, Inc.|Business apps|content management
+F5, Inc.|Networking|application delivery;app security
+Storyblok|Business apps|headless CMS
+Dragonfly|Databases|in-memory data store
+7AI|Security|AI security operations
+Supabase|Databases|Postgres backend platform
+NinjaOne|Cloud ops|endpoint management
+Ingram Micro|Consulting|IT distribution
+Tines|Security|security automation
+Braze|Business apps|customer engagement
+Rocket Software|Cloud ops|mainframe modernization
+Kyndryl|Consulting|IT infrastructure services
+Dash0|Observability|OpenTelemetry observability
+Concentric AI|Security|data security governance
+Workday|Business apps|HR and finance software
+EPAM|Consulting|software engineering services
+ScaleOps|Cloud cost|Kubernetes resource optimization
+GitLab|DevTools|DevSecOps platform;source control
+Amazon Leo|Networking|satellite internet
+eero|Networking|mesh Wi-Fi
+Wallarm|Security|API security
+Xosphere|Cloud cost|Spot instance automation
+Avnet|Hardware|electronics distribution
+You.com|AI|AI search
+Globant|Consulting|software engineering services
+CloudZero|Cloud cost|cloud cost intelligence
+Turbot|Cloud ops|cloud governance;guardrails
+O’Reilly|Training|tech learning
+Selector AI|Networking|network operations AI
+Atlan|Data|data catalog;governance
+Hexaware|Consulting|IT services
+incident.io|Observability|incident management
+Lumen|Networking|network services
+Ring LLC|Hardware|home security devices
+Tiger Data|Databases|time-series Postgres
+Veracode|Security|application security testing
+Plural|Cloud ops|Kubernetes fleet management
+Insight|Consulting|IT solutions
+Thomson Reuters|Business apps|legal and tax information
+HiddenLayer|Security|security for AI models
+ZS|Consulting|life sciences consulting
+SlashID|Identity|identity security
+J.P. Morgan|Finance|banking;payments
+Abnormal AI|Security|email security
+TUYA|Hardware|IoT platform
+Anchor Browser|AI|browsers for AI agents
+DXC Technology|Consulting|IT services
+Baz|AI|AI code review
+TrendAI™|Security|cybersecurity;cloud security
+Eon|Backup|cloud backup
+Upwind|Security|runtime cloud security
+Sedai|Cloud cost|autonomous cloud optimization
+Infisical|Security|secrets management
+Dataiku|AI|data science platform
+Jamf|Cloud ops|Apple device management
+NTT DATA|Consulting|IT services
+Atlassian|DevTools|Jira;team collaboration
+Camunda|Business apps|process orchestration
+Arrow Electronics|Hardware|electronics distribution
+Bonterra|Business apps|nonprofit software
+Antithesis|DevTools|autonomous testing
+HAProxy Technologies|Networking|load balancing
+fal.ai|AI|generative media inference
+Runway|AI|generative video
+Dynatrace|Observability|application monitoring
+Presidio|Consulting|IT solutions
+CodeRabbit|AI|AI code review
+New Relic|Observability|application monitoring
+Chainguard|Security|secure container images
+Cast AI|Cloud cost|Kubernetes cost automation
+Caylent|Consulting|AWS consulting
+AllCloud|Consulting|AWS consulting
+Arize AI|AI|AI observability;evaluation
+Cognizant|Consulting|IT services
+Megaport|Networking|network as a service
+Sumo Logic|Observability|log analytics
+TextQL|AI|AI data analyst
+HUMAIN|AI|AI infrastructure
+Qlik|Data|analytics;data integration
+Mintlify|DevTools|documentation platform
+TDK SensEI|Hardware|industrial sensors;edge AI
+RisingWave Labs|Databases|streaming database
+C1|Consulting|IT services
+Carahsoft|Consulting|government IT distribution
+KnowBe4|Security|security awareness training
+Miggo Security|Security|application detection and response
+Drata|Security|compliance automation
+MontyCloud|Cloud ops|cloud operations
+Arpio|Backup|AWS disaster recovery
+Kion|Cloud ops|cloud governance;FinOps
+Toptal|Consulting|freelance tech talent
+Finout|Cloud cost|FinOps
+Effectual|Consulting|AWS managed services
+Zoom|Business apps|video meetings
+Harness|DevTools|CI/CD;software delivery
+Semgrep|Security|code scanning
+Braintrust|AI|AI evaluation
+DataHub|Data|data catalog
+Docebo|Training|learning platform
+DBeaver|Databases|database client
+MongoDB|Databases|document database
+Boomi|Data|integration platform
+SingleStore|Databases|real-time SQL database
+Solace|Data|event streaming
+SentinelOne|Security|endpoint security
+Horizon3|Security|autonomous penetration testing
+Cohere|AI|enterprise language models
+Parallel Web Systems|AI|web search for AI agents
+Adobe|Business apps|creative and marketing software
+Incedo|Consulting|digital and data services
+Jellyfish|DevTools|engineering analytics
+Multiverse Computing|AI|model compression;quantum software
+Thales|Security|encryption;data security
+Cutover|Cloud ops|runbook automation
+Twingate|Networking|zero trust access
+Etleap|Data|ETL pipelines
+ClickHouse|Databases|analytics database
+Procore|Business apps|construction software
+CrowdStrike|Security|endpoint security;threat intelligence
+Salesforce|Business apps|CRM
+Informatica|Data|data management
+Neo4j|Databases|graph database
+Temporal|DevTools|durable workflows
+AWS Village|AWS|AWS service demos;experts
+Vanta|Security|compliance automation
+Darktrace|Security|AI threat detection
+Fortinet|Security|firewalls;network security
+Runpod|AI|GPU cloud
+Infoblox|Networking|DNS;IP address management
+Snowflake|Data|data cloud;data warehouse
+NVIDIA|Hardware|GPUs;AI computing
+Anthropic|AI|Claude;foundation models
+VeloDB|Databases|real-time analytics;Apache Doris
+Zilliz|Databases|vector database;Milvus
+Union.ai|AI|ML workflow orchestration
+Credera, an Omnicom Consultancy|Consulting|consulting
+Cloudelligent|Consulting|AWS consulting
+Itential|Networking|network automation
+Databricks|Data|lakehouse;data and AI
+Rubrik|Backup|data security;backup
+Notion Labs, Inc.|Business apps|workspace;docs
+YugabyteDB|Databases|distributed SQL
+Orca Security|Security|cloud security
+Fastly|Networking|CDN;edge compute
+Sourcegraph|DevTools|code search;AI coding
+Digitate|Cloud ops|AIOps
+HCLTech|Consulting|IT services
+Sublime Security|Security|email security
+Zenity|Security|AI agent security
+Canva|Business apps|design
+Scale AI|AI|training data;evaluation
+AWS On Air|AWS|live broadcast
+DataDome|Security|bot protection
+Row Zero|Data|big-data spreadsheet
+Asana|Business apps|work management
+WSO2, LLC|DevTools|API management;identity
+Postman|DevTools|API development
+Superblocks|DevTools|internal apps
+TestMu AI|DevTools|test automation
+OutSystems|DevTools|low-code
+Atos|Consulting|IT services
+The Wall Street Journal|Media|news
+IBM Cloudability|Cloud cost|FinOps
+Confluent, an IBM Company|Data|data streaming;Apache Kafka
+AWS|AWS|AWS meeting room
+Strike48|Security|agentic security operations;log intelligence
+Ciroos|Observability|AI site reliability;incident investigation
+Draftt|Cloud ops|tech debt governance;version upgrades
+Gambit Security|Backup|cyber resilience;recovery readiness
+DualBird|Data|Spark acceleration;data processing
+DevZero|Cloud cost|Kubernetes cost optimization
+Formal|Security|data access security
+Domino|AI|enterprise AI platform;MLOps
+LTM|Consulting|IT services
+Terra Security|Security|AI penetration testing
+Maze|Security|AI vulnerability management
+Keycard|Identity|identity for AI agents
+Geordie|Security|AI agent security
+Hud|DevTools|production context for AI coding
+Blast Security|Security|preventive cloud security
+North.cloud|Cloud cost|AWS cost optimization

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>re:Invent 2026 expo floor</title>
+  <meta name="description" content="Unofficial interactive map of the AWS re:Invent 2026 expo floor. Plan booths, mark visits, keep notes.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
+  <!-- build.py replaces the next line with the contents of src/styles.css -->
+  <!-- BUILD:STYLES -->
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- Top bar: title, search, status filters and field toggles -->
+  <header class="bar">
+    <div class="title">
+      <h1>re:Invent 2026 expo floor</h1>
+      <span class="tally" id="tally" aria-live="polite"></span>
+    </div>
+
+    <div class="find">
+      <input id="search" type="search" placeholder="Name, booth number or topic"
+             aria-label="Find a booth by name, number or topic"
+             autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button class="bar-button" id="listButton" type="button" aria-expanded="false" aria-controls="list">List</button>
+      <button class="bar-button" id="menuButton" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    </div>
+
+    <div class="chips" role="group" aria-label="Show on map and list">
+      <button class="chip" data-filter="all" aria-pressed="true" type="button"><i></i>All</button>
+      <button class="chip" data-filter="toVisit" aria-pressed="false" type="button"><i></i>To visit <b id="countToVisit">0</b></button>
+      <button class="chip" data-filter="visited" aria-pressed="false" type="button"><i></i>Visited <b id="countVisited">0</b></button>
+      <button class="chip" data-filter="followUp" aria-pressed="false" type="button"><i></i>Follow up <b id="countFollowUp">0</b></button>
+      <button class="chip" id="colourByField" aria-pressed="false" type="button"><i></i>Colour by field</button>
+    </div>
+
+    <div class="chips fields" id="fields" role="group" aria-label="Fields shown on the map" hidden></div>
+  </header>
+
+  <!-- The map: floor drawing underneath, booths drawn on top as SVG -->
+  <main class="map" id="map" aria-label="Expo floor map">
+    <div id="stage">
+      <!-- build.py replaces FLOOR_IMAGE with data/floor.webp as a data URI -->
+      <img id="floor" alt="" draggable="false" src="FLOOR_IMAGE">
+      <svg id="booths" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"
+           role="img" aria-label="Booths on the expo floor"></svg>
+    </div>
+
+    <div class="zoom">
+      <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+      <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+      <button type="button" id="zoomFit" class="fit" aria-label="Show the whole floor">Fit</button>
+    </div>
+
+    <div class="hint" id="hint">Tap a booth for details. Double-tap to plan it, and again to mark it visited</div>
+
+    <!-- Details for the selected booth -->
+    <section class="card" id="card" hidden aria-live="polite">
+      <div class="card-top">
+        <div class="tile" id="cardTile" aria-hidden="true"></div>
+        <div class="grow">
+          <h2 id="cardName"></h2>
+          <div class="sub" id="cardSub"></div>
+        </div>
+        <button class="close" id="cardClose" type="button" aria-label="Close booth details">×</button>
+      </div>
+
+      <div class="tags" id="cardTags" hidden></div>
+
+      <div class="actions">
+        <button class="action to-visit" id="cardToVisit" type="button" aria-pressed="false">★ To visit</button>
+        <button class="action visited" id="cardVisited" type="button" aria-pressed="false">✓ Visited</button>
+        <button class="action follow-up" id="cardFollowUp" type="button" aria-pressed="false">⚑ Follow up</button>
+      </div>
+
+      <div class="row">
+        <textarea id="cardNote" rows="2" maxlength="1000"
+                  placeholder="Notes: who you met, what to follow up on"
+                  aria-label="Notes for this booth"></textarea>
+      </div>
+      <div class="row" id="cardRenameRow" hidden>
+        <input id="cardRename" type="text" maxlength="60" placeholder="Booth name" aria-label="Booth name" autocomplete="off">
+      </div>
+      <button class="link" id="cardEdit" type="button">Edit name</button>
+    </section>
+  </main>
+
+  <!-- Menu: export, restore, reset and the about text -->
+  <section class="menu" id="menu" aria-label="Notes, backup and about" hidden>
+    <div class="menu-top">
+      <h2>Notes and backup</h2>
+      <button class="close" id="menuClose" type="button" aria-label="Close menu">×</button>
+    </div>
+
+    <div class="menu-body">
+      <p>Your marks are saved on this device, in this browser. Use Export my notes to back them up or move them.</p>
+
+      <div class="menu-buttons">
+        <button type="button" id="exportSave">Export my notes</button>
+        <button type="button" id="exportCopy">Copy notes</button>
+        <button type="button" id="restoreButton">Restore from a file</button>
+        <button type="button" id="clearButton">Clear all marks</button>
+      </div>
+      <input type="file" id="restoreFile" accept=".json,application/json" hidden>
+      <p id="menuMessage" aria-live="polite"></p>
+      <textarea id="exportBox" readonly hidden aria-label="Exported notes"></textarea>
+
+      <p class="credit">Vibe coded by Ekko and Claude</p>
+      <p>Unofficial and not affiliated with AWS. Free to use, not for sale or profit. Built from the Level 2 Expo floor plan as published on November 26, 2026. Booths can still move, so check the AWS Events app if one isn’t where the map says. May contain errors or incorrect tags. Feedback for improvements is welcome.</p>
+    </div>
+  </section>
+
+  <!-- Every booth as a list, filtered by the search box and chips -->
+  <section class="list" id="list" aria-label="Booth list">
+    <ul id="listItems"></ul>
+    <div class="empty" id="listEmpty" hidden></div>
+  </section>
+
+</div>
+
+<!-- build.py replaces the next two lines with the floor-plan data and src/app.js -->
+<!-- BUILD:DATA -->
+<!-- BUILD:SCRIPT -->
+</body>
+</html>

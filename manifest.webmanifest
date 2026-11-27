@@ -1,0 +1,8 @@
+{
+  "name": "re:Invent 2026 expo floor",
+  "short_name": "Expo map",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#E9EDF3",
+  "theme_color": "#101B33"
+}
